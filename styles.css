@@ -69,7 +69,7 @@ button {
 .hero img {
     background-color: grey;
     width: 600px;
-    height: 400px;
+    height: 300px;
     border-radius: 6px;
 }
 
@@ -83,6 +83,8 @@ button {
 h2 {
     text-align: center;
     color: #3e2723;
+    margin-bottom: 30px;
+    font-size: 36px;
 }
 
 .item {
@@ -96,6 +98,7 @@ h2 {
     display: flex;
     justify-content: center;
     gap: 30px;
+    padding: 20px;
 }
 
 /* Qoute Section */
