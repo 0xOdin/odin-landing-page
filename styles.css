@@ -132,6 +132,15 @@ h2 {
     margin: 0px;
 }
 
+.cta h2 {
+    color: #f9faf8;
+}
+
+.cta p {
+    color: #E5E7EB;
+}
+
+
 .cta {
     background-color: #8D6E63;
     display: flex;
@@ -151,6 +160,7 @@ h2 {
 
 .cta button {
     border: 2px solid #FFFFFF;
+    color: #3e2723;
     width: 100px;
     height: 40px;
     display: flex;
