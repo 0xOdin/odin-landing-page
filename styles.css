@@ -103,3 +103,26 @@ h2 {
     justify-content: center;
     gap: 40px;
 }
+
+/* Qoute Section */
+
+.quote {
+    background-color: #EDE4DA;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+#quote {
+    color: #3e2723;
+    font-size: 36px;
+    font-weight: 300;
+    font-style: italic;
+}
+
+#qsource {
+    color: black;
+    font-size: 24px;
+    display: flex;
+    justify-content: flex-end;
+}
