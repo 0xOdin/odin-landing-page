@@ -69,7 +69,7 @@ button {
     background-color: #8D6E63;
     border:#8D6E63;
     border-radius: 5px;
-    padding: 6px 12px;
+    padding: 10px 18px;
 }
 
 .hero img {
@@ -81,32 +81,25 @@ button {
 
 /* Info Section */
 
-.info h2 {
+.item img {
+    width: 100px;
+    height: 100px;
+}
+
+h2 {
     text-align: center;
     color: #3e2723;
 }
 
-
-.cards {
-    padding: 0px;
-    margin: 0px;
+.item {
+    max-width: 200px;
     display: flex;
-    justify-content: space-around;
+    flex-direction: column;
     align-items: center;
-    
 }
 
-.card {
-    max-width: 150px;
-}
-
-.outline {
-    border: 3px solid #3e2723;
-    border-radius: 16px;
-    width: 150px;
-    height: 150px;
+.container {
     display: flex;
     justify-content: center;
-    align-items: center;
+    gap: 40px;
 }
-
