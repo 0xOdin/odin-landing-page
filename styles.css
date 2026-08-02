@@ -38,11 +38,6 @@ header {
     display: flex;
 }
 
-.links {
-    display: flex;
-    align-items: center;
-}
-
 /* Hero Section */
 
 .hero {
@@ -101,7 +96,7 @@ h2 {
 .container {
     display: flex;
     justify-content: center;
-    gap: 40px;
+    gap: 30px;
 }
 
 /* Qoute Section */
@@ -139,7 +134,7 @@ h2 {
     background-color: #8D6E63;
     display: flex;
     margin: 50px;
-    padding: 20px;
+    padding: 50px 20px;
     border-radius: 16px;
     justify-content: space-around;
     align-items: center;
@@ -170,4 +165,5 @@ h2 {
     display: flex;
     justify-content: center;
     align-items: center;
+    padding: 16px 0;
 }
