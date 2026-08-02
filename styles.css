@@ -2,14 +2,14 @@ body {
     font-family: "Roboto", sans-serif;
     display: flex;
     flex-direction: column;
-    padding: 0px;
-    margin: 0px;
+    padding: 0;
+    margin: 0;
 }
 
 ul {
     list-style-type: none;
-    padding: 0px;
-    margin: 0px;
+    padding: 0;
+    margin: 0;
     display: flex;
     gap: 12px;
 }
@@ -20,10 +20,18 @@ a {
     font-size: 18px;
 }
 
+.content {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
 /* Header Section */
 
 header {
     background-color: #3e2723;
+}
+
+header .content {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -39,8 +47,11 @@ header {
 
 .hero {
     background-color: #3e2723;
+}
+
+.hero .content {
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
     padding: 20px 20px 70px;
     gap: 30px;
@@ -70,6 +81,7 @@ button {
     height: 300px;
     border-radius: 6px;
 }
+
 
 /* Info Section */
 
@@ -103,6 +115,9 @@ h2 {
 
 .quote {
     background-color: #EDE4DA;
+}
+
+.quote .content{
     display: flex;
     flex-direction: column;
     padding: 20px;
@@ -126,8 +141,8 @@ h2 {
 
 .cta p,
 .cta h2 {
-    padding: 0px;
-    margin: 0px;
+    padding: 0;
+    margin: 0;
 }
 
 .cta h2 {
@@ -138,13 +153,15 @@ h2 {
     color: #E5E7EB;
 }
 
-
 .cta {
+    padding: 70px 0;
+}
+
+.cta .content{
     background-color: #8D6E63;
     display: flex;
-    margin: 50px;
-    padding: 50px 20px;
-    border-radius: 16px;
+    padding: 40px 20px;
+    border-radius: 10px;
     justify-content: space-around;
     align-items: center;
     gap: 30px;
@@ -171,6 +188,9 @@ h2 {
 
 footer {
     background-color: #3e2723;
+}
+
+footer .content {
     color: #f9faf8;
     display: flex;
     justify-content: center;
